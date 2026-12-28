@@ -49,7 +49,7 @@ export default async function Dashboard() {
   return (
     <main className="app">
       <header>
-        <strong className="brand"><i />Kuku Books</strong>
+        <strong className="brand"><i />Nkhuku Books</strong>
         <nav><a className="on" href="#top">Dashboard</a><a href="#record">Record</a><a href="#activity">Activity</a></nav>
         <div className="me"><SignOutButton /><span className="avatar">{user.name.slice(0, 2).toUpperCase()}</span></div>
       </header>

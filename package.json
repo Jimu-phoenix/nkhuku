@@ -1,5 +1,5 @@
 {
-  "name": "kuku-books",
+  "name": "nkhuku-books",
   "private": true,
   "scripts": {
     "dev": "next dev",

@@ -8,7 +8,7 @@ export default async function Login({ searchParams }: { searchParams: Promise<{ 
   return (
     <main className="login">
       <div className="card">
-        <h1>Kuku Books</h1>
+        <h1>Nkhuku Books</h1>
         <p>Sign in with the Google account on the team list.</p>
         {error && <p className="note bad">That account could not sign in. Check you picked the right email.</p>}
         <SignInButton />
